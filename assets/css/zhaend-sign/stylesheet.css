@@ -1,8 +1,8 @@
 @font-face {
     font-family: 'Zhaend Signature';
     src:
-        url('../../fonts/zhaend-sign/shopping_script_demo.woff2') format('woff2'),
-        url('../../fonts/zhaend-sign/shopping_script_demo.woff') format('woff');
+        url('../../fonts/shopping/shopping_script_demo.woff2') format('woff2'),
+        url('../../fonts/shopping/shopping_script_demo.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
